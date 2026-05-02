@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "rearchambers:block/closed_eyeblossom"
+  }
+}

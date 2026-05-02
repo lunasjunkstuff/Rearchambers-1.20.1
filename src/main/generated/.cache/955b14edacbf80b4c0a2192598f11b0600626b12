@@ -1,3 +1,7 @@
-// 1.20.1	2026-05-02T10:01:47.3935036	Rearchambers/Block Loot Tables
+// 1.20.1	2026-05-02T12:14:18.1054868	Rearchambers/Block Loot Tables
+097797f33e000528f3c7263ea7f48b6942d646f5 data\rearchambers\loot_tables\blocks\open_eyeblossom.json
+3cb352b340b5d0f70f0622182c44794bcb8d6765 data\rearchambers\loot_tables\blocks\open_potted_eyeblossom.json
+9d3ebb19f31460815f9828a40b3ef2535e359afc data\rearchambers\loot_tables\blocks\closed_eyeblossom.json
 c1c1374cc888c3851a19bbf5bc87bc32f0d2b112 data\rearchambers\loot_tables\blocks\pale_moss_block.json
 9587a647d2d4c348be5a424984ad8797f61d582e data\rearchambers\loot_tables\blocks\pale_moss_carpet.json
+f38b181b16013a654b599c687dd87640f6396de3 data\rearchambers\loot_tables\blocks\closed_potted_eyeblossom.json

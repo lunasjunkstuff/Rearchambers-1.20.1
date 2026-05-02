@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "rearchambers:block/open_eyeblossom"
+  }
+}

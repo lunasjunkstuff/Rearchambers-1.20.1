@@ -15,6 +15,9 @@ public class ModModelProvider extends FabricModelProvider {
     public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
         //das erklär ich dir lieber selbst👀
         blockStateModelGenerator.registerWoolAndCarpet(ModBlocks.PALE_MOSS_BLOCK, ModBlocks.PALE_MOSS_CARPET);
+
+        blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.CLOSED_EYEBLOSSOM, ModBlocks.CLOSED_POTTED_EYEBLOSSOM, BlockStateModelGenerator.TintType.NOT_TINTED);
+        blockStateModelGenerator.registerFlowerPotPlant(ModBlocks.OPEN_EYEBLOSSOM, ModBlocks.OPEN_POTTED_EYEBLOSSOM, BlockStateModelGenerator.TintType.NOT_TINTED);
     }
 
     @Override

@@ -13,5 +13,10 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
     public void generate() {
         addDrop(ModBlocks.PALE_MOSS_BLOCK);
         addDrop(ModBlocks.PALE_MOSS_CARPET);
+
+        addDrop(ModBlocks.CLOSED_EYEBLOSSOM);
+        addPottedPlantDrops(ModBlocks.CLOSED_POTTED_EYEBLOSSOM);
+        addDrop(ModBlocks.OPEN_EYEBLOSSOM);
+        addPottedPlantDrops(ModBlocks.OPEN_POTTED_EYEBLOSSOM);
     }
 }

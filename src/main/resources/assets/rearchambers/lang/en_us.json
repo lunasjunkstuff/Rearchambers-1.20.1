@@ -1,4 +1,9 @@
 {
   "block.rearchambers.pale_moss_block": "Pale Moss",
-  "block.rearchambers.pale_moss_carpet": "Pale Moss Carpet"
+  "block.rearchambers.pale_moss_carpet": "Pale Moss Carpet",
+
+  "block.rearchambers.closed_eyeblossom": "Closed Eye Blossom",
+  "block.rearchambers.closed_potted_eyeblossom": "Potted Closed Eye Blossom",
+  "block.rearchambers.open_eyeblossom": "Open Eye Blossom",
+  "block.rearchambers.open_potted_eyeblossom": "Potted Open Eye Blossom"
 }

@@ -5,9 +5,8 @@ import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroupEntries;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
-import net.minecraft.block.Block;
-import net.minecraft.block.Blocks;
-import net.minecraft.block.CarpetBlock;
+import net.minecraft.block.*;
+import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
@@ -22,11 +21,21 @@ public class ModBlocks {
     public static final Block PALE_MOSS_CARPET = registerBlock("pale_moss_carpet",
             new CarpetBlock(FabricBlockSettings.copyOf(Blocks.MOSS_CARPET)));
 
+    public static final Block CLOSED_EYEBLOSSOM = registerBlock("closed_eyeblossom",
+            new FlowerBlock(StatusEffects.BAD_OMEN, 24000, FabricBlockSettings.copyOf(Blocks.POPPY)));
+    public static final Block CLOSED_POTTED_EYEBLOSSOM = registerBlock("closed_potted_eyeblossom",
+            new FlowerPotBlock(ModBlocks.CLOSED_EYEBLOSSOM, FabricBlockSettings.copyOf(Blocks.POTTED_POPPY)));
 
+    public static final Block OPEN_EYEBLOSSOM = registerBlock("open_eyeblossom",
+            new FlowerBlock(StatusEffects.BAD_OMEN, 24000, FabricBlockSettings.copyOf(Blocks.POPPY)));
+    public static final Block OPEN_POTTED_EYEBLOSSOM = registerBlock("open_potted_eyeblossom",
+            new FlowerPotBlock(ModBlocks.OPEN_EYEBLOSSOM, FabricBlockSettings.copyOf(Blocks.POTTED_POPPY)));
 
     public static void addBlocksToNaturalTabItemGroup(FabricItemGroupEntries entries) {
         entries.add(ModBlocks.PALE_MOSS_BLOCK);
         entries.add(PALE_MOSS_CARPET);
+        entries.add(ModBlocks.CLOSED_EYEBLOSSOM);
+        entries.add(ModBlocks.OPEN_EYEBLOSSOM);
     }
 
     public static void addBlocksToBuildingBlocksTabItemGroup(FabricItemGroupEntries entries) {
